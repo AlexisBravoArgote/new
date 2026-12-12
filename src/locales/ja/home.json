@@ -435,7 +435,8 @@
         },
         "follow": {
             "dc": "Dental City のSNSにお問い合わせください。",
-            "kids": "Dental City Kids & Family のSNSにお問い合わせください。"
+            "kids": "Dental City Kids & Family のSNSにお問い合わせください。",
+            "providencia": "Dental City Providencia のSNSにお問い合わせください。"
         },
         "mapTitle": "マップ {{name}}",
         "days": {
@@ -451,7 +452,7 @@
         "msg": {
             "dc": "こんにちは、Dental City で予約を取りたいです。",
             "kids": "こんにちは、Dental City Kids で予約を取りたいです。",
-            "providencia": "こんにちは、Dental City Providencia の開院について情報をいただきたいです。"
+            "providencia": "こんにちは、Dental City Providencia で予約を取りたいです。"
         },
         "comingSoon": {
             "badge": "近日オープン",

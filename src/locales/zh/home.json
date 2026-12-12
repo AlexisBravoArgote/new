@@ -435,7 +435,8 @@
         },
         "follow": {
             "dc": "通过社交媒体联系 Dental City。",
-            "kids": "通过社交媒体联系 Dental City Kids & Family。"
+            "kids": "通过社交媒体联系 Dental City Kids & Family。",
+            "providencia": "通过社交媒体联系 Dental City Providencia。"
         },
         "mapTitle": "{{name}} 地图",
         "days": {
@@ -451,7 +452,7 @@
         "msg": {
             "dc": "您好，我想在 Dental City 预约一个看诊时间。",
             "kids": "您好，我想在 Dental City Kids 预约一个看诊时间。",
-            "providencia": "您好，我想了解 Dental City Providencia 新诊所的开业信息。"
+            "providencia": "您好，我想在 Dental City Providencia 预约一个看诊时间。"
         },
         "comingSoon": {
             "badge": "即将开业",

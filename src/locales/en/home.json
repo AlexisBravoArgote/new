@@ -438,7 +438,8 @@
         },
         "follow": {
             "dc": "Contact Dental City on social media.",
-            "kids": "Contact Dental City Kids & Family on social media."
+            "kids": "Contact Dental City Kids & Family on social media.",
+            "providencia": "Contact Dental City Providencia on social media."
         },
         "mapTitle": "Map {{name}}",
         "days": {
@@ -454,7 +455,7 @@
         "msg": {
             "dc": "Hello, I would like to book an appointment at Dental City.",
             "kids": "Hello, I would like to book an appointment at Dental City Kids.",
-            "providencia": "Hello, I would like information about the opening of Dental City Providencia."
+            "providencia": "Hello, I would like to book an appointment at Dental City Providencia."
         },
         "comingSoon": {
             "badge": "Coming soon",

@@ -435,7 +435,8 @@
         },
         "follow": {
             "dc": "Dental City의 소셜 미디어로 문의하세요.",
-            "kids": "Dental City Kids & Family 소셜 계정으로 문의하세요."
+            "kids": "Dental City Kids & Family 소셜 계정으로 문의하세요.",
+            "providencia": "Dental City Providencia 소셜 계정으로 문의하세요."
         },
         "mapTitle": "지도 {{name}}",
         "days": {
@@ -451,7 +452,7 @@
         "msg": {
             "dc": "안녕하세요, Dental City에 내원 예약을 원합니다.",
             "kids": "안녕하세요, Dental City Kids에 내원 예약을 원합니다.",
-            "providencia": "안녕하세요, Dental City Providencia 개원 정보를 받고 싶습니다."
+            "providencia": "안녕하세요, Dental City Providencia에 내원 예약을 원합니다."
         },
         "comingSoon": {
             "badge": "곧 오픈",

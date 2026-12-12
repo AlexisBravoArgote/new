@@ -435,7 +435,8 @@
         },
         "follow": {
             "dc": "Kontaktieren Sie Dental City in den sozialen Medien.",
-            "kids": "Kontaktieren Sie Dental City Kids & Family in den sozialen Medien."
+            "kids": "Kontaktieren Sie Dental City Kids & Family in den sozialen Medien.",
+            "providencia": "Kontaktieren Sie Dental City Providencia in den sozialen Medien."
         },
         "mapTitle": "Karte {{name}}",
         "days": {
@@ -451,7 +452,7 @@
         "msg": {
             "dc": "Hallo, ich möchte einen Termin bei Dental City buchen.",
             "kids": "Hallo, ich möchte einen Termin bei Dental City Kids buchen.",
-            "providencia": "Hallo, ich möchte Informationen zur Eröffnung von Dental City Providencia erhalten."
+            "providencia": "Hallo, ich möchte einen Termin bei Dental City Providencia buchen."
         },
         "comingSoon": {
             "badge": "Demnächst",

@@ -286,12 +286,7 @@ function Hero() {
                                         className="mt-1 flex w-full items-center justify-between gap-2 rounded-xl px-4 py-3 text-left transition hover:bg-white/10"
                                         role="menuitem"
                                     >
-                                        <span className="flex flex-col items-start">
-                                            <span>Dental City Providencia</span>
-                                            <span className="text-[10px] font-semibold uppercase tracking-[.16em] text-[#e4b892]">
-                                                {t("locations.comingSoon.badge")}
-                                            </span>
-                                        </span>
+                                        <span>Dental City Providencia</span>
                                         <svg
                                             viewBox="0 0 24 24"
                                             className="h-5 w-5"
@@ -1662,6 +1657,14 @@ function LocationsTabs() {
         ],
         [t, closedLabel]
     );
+    const providenciaScheduleRows = useMemo(
+        () => [
+            { day: t("locations.days.monFri"), time: ["10:00 - 14:00", "16:00 - 20:00"] },
+            { day: t("locations.days.sat"), time: "9:00 - 15:00" },
+            { day: t("locations.days.sun"), time: closedLabel, closed: true },
+        ],
+        [t, closedLabel]
+    );
     const holidayRows = useMemo(
         () => [
             { day: t("locations.holidayDates.dec24"), closed: true },
@@ -1702,22 +1705,21 @@ function LocationsTabs() {
                 holidays: holidayRows,
             },
             "Dental City Providencia": {
-                comingSoon: true,
-                query: "CentrOttawa Plaza, Ottawa 1406, Providencia, Guadalajara, Jalisco",
+                displayName: "Dental City Smile Atelier",
+                query: "Dental City Smile Atelier, Ottawa 1406, Providencia, Guadalajara, Jalisco",
                 address:
-                    "CentrOttawa Plaza · Ottawa 1406, esq. Pablo Neruda, Providencia, 44630 Guadalajara, Jal.",
-                phones: [],
-                whatsapp: "33 3308 7833",
+                    "CentrOttawa Plaza · Ottawa 1406, local 7 (planta alta), esq. Pablo Neruda, Providencia, 44630 Guadalajara, Jal.",
+                phones: ["33 4355 7150"],
+                whatsapp: "33 4773 8427",
                 socials: [
-                    { key: "facebook", label: "Facebook", href: "https://www.facebook.com/DentalCityOficial/", icon: FacebookIcon },
-                    { key: "instagram", label: "Instagram", href: "https://www.instagram.com/dentalcity_oficial/", icon: InstagramIcon },
-                    { key: "whatsapp", label: "WhatsApp", href: WA_URL, icon: WhatsAppIcon },
+                    { key: "instagram", label: "Instagram", href: "https://www.instagram.com/dentalcity.smileatelier/", icon: InstagramIcon },
+                    { key: "whatsapp", label: "WhatsApp", href: "https://api.whatsapp.com/send?phone=5213347738427", icon: WhatsAppIcon },
                 ],
-                schedule: [],
-                holidays: [],
+                schedule: providenciaScheduleRows,
+                holidays: holidayRows,
             },
         }),
-        [scheduleRows, holidayRows]
+        [scheduleRows, providenciaScheduleRows, holidayRows]
     );
 
     const [tab, setTab] = useState("Dental City");
@@ -1908,7 +1910,7 @@ function LocationsTabs() {
 
                     <div className="mt-6">
                         <div className="flex flex-wrap items-center justify-between gap-3">
-                            <h4 id="clinic-branch-heading" className="scroll-mt-[120px] text-2xl font-semibold tracking-wide md:scroll-mt-[132px]">{tab}</h4>
+                            <h4 id="clinic-branch-heading" className="scroll-mt-[120px] text-2xl font-semibold tracking-wide md:scroll-mt-[132px]">{active.displayName || tab}</h4>
                             {isComingSoon ? (
                                 <div className="inline-flex items-center gap-2 rounded-full border border-[#e4b892]/40 bg-[#e4b892]/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[.16em] text-[#e4b892]">
                                     <SparkleIcon />
@@ -2017,11 +2019,14 @@ function LocationsTabs() {
                                                     {t("locations.labels.closed")}
                                                 </span>
                                             ) : (
-                                                    <span className="relative grid place-items-center whitespace-nowrap px-3 py-1.5 text-xs font-semibold text-green-300 rounded-full bg-green-500/15 leading-[1] md:leading-normal">
-
-                                                    <span className="pointer-events-none absolute inset-0 rounded-full ring-1 ring-green-300/25" />
-                                                    {s.time}
-                                                </span>
+                                                <div className="flex flex-col items-end gap-1.5 sm:flex-row sm:flex-wrap sm:justify-end">
+                                                    {[].concat(s.time).map((range) => (
+                                                        <span key={range} className="relative grid place-items-center whitespace-nowrap px-3 py-1.5 text-xs font-semibold text-green-300 rounded-full bg-green-500/15 leading-[1] md:leading-normal">
+                                                            <span className="pointer-events-none absolute inset-0 rounded-full ring-1 ring-green-300/25" />
+                                                            {range}
+                                                        </span>
+                                                    ))}
+                                                </div>
                                             )}
                                         </div>
                                     </li>
@@ -2139,6 +2144,7 @@ function LocationsTabs() {
                             <p className="mt-2 text-[15px] leading-relaxed text-white/90">
                                 {tab === "Dental City" && t("locations.follow.dc")}
                                 {tab === "Dental City Kids & Family" && t("locations.follow.kids")}
+                                {tab === "Dental City Providencia" && t("locations.follow.providencia")}
                                 {isComingSoon && t("locations.comingSoon.followNote")}
                             </p>
                             <div className="mt-3 flex flex-wrap gap-3">

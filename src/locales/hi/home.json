@@ -435,7 +435,8 @@
         },
         "follow": {
             "dc": "सोशल मीडिया पर Dental City से संपर्क करें।",
-            "kids": "सोशल मीडिया पर Dental City Kids & Family से संपर्क करें।"
+            "kids": "सोशल मीडिया पर Dental City Kids & Family से संपर्क करें।",
+            "providencia": "सोशल मीडिया पर Dental City Providencia से संपर्क करें।"
         },
         "mapTitle": "मानचित्र {{name}}",
         "days": {
@@ -451,7 +452,7 @@
         "msg": {
             "dc": "नमस्ते, मैं Dental City में अपॉइंटमेंट बुक करना चाहता/चाहती हूँ।",
             "kids": "नमस्ते, मैं Dental City Kids में अपॉइंटमेंट बुक करना चाहता/चाहती हूँ।",
-            "providencia": "नमस्ते, मैं Dental City Providencia के उद्घाटन की जानकारी चाहता/चाहती हूँ।"
+            "providencia": "नमस्ते, मैं Dental City Providencia में अपॉइंटमेंट बुक करना चाहता/चाहती हूँ।"
         },
         "comingSoon": {
             "badge": "जल्द आ रहा है",
