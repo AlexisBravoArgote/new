@@ -120,10 +120,10 @@ export default function TopBar({ bgOpacity, lang: langProp = "es" }) {
                 {/* Logo — sello flotante: móvil a la derecha, desktop a la izquierda (no mueve el layout) */}
                 <div className="dc-topbar-brand relative inline-flex shrink-0 items-center justify-center rounded-full p-2 transition-transform duration-500 hover:scale-[1.03] hover:brightness-110">
                     <YearsSeal
-                        number={t("topbar.yearsBadgeNumber", { defaultValue: "26" })}
+                        number={t("topbar.yearsBadgeNumber", { defaultValue: "27" })}
                         label={t("topbar.yearsBadgeLabel", { defaultValue: "años" })}
                         ariaLabel={t("topbar.yearsBadgeAria", {
-                            defaultValue: "26 años de experiencia en Dental City",
+                            defaultValue: "27 años de experiencia en Dental City",
                         })}
                         className="pointer-events-none absolute top-1/2 z-20 -translate-y-1/2 left-full ml-1.5"
                     />

@@ -267,7 +267,7 @@ export default function PatientReviewsSection() {
                                 t("reviews.highlightsRight", {
                                     returnObjects: true,
                                     defaultValue: [
-                                        "Más de 26 años de experiencia",
+                                        "Más de 27 años de experiencia",
                                         "Invisalign Emerald Provider",
                                         "Implantes Straumann premium",
                                     ],

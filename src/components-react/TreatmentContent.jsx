@@ -70,9 +70,9 @@ function TreatmentBrandClose({ common }) {
     return (
         <div className="dc-treatment-brand-close mx-auto mt-14 max-w-2xl text-center md:mt-16">
             <YearsSeal
-                number={common.brandCloseYearsNumber ?? "26"}
+                number={common.brandCloseYearsNumber ?? "27"}
                 label={common.brandCloseYearsLabel ?? "años"}
-                ariaLabel={common.brandCloseYearsAria ?? "26 años de experiencia en Dental City"}
+                ariaLabel={common.brandCloseYearsAria ?? "27 años de experiencia en Dental City"}
                 className="dc-treatment-brand-close__seal mx-auto"
             />
             <p className="mt-5 font-display text-2xl font-semibold leading-snug tracking-tight text-[#e4b892] md:text-3xl">
