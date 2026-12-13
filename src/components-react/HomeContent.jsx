@@ -1667,9 +1667,9 @@ function LocationsTabs() {
     );
     const holidayRows = useMemo(
         () => [
-            { day: t("locations.holidayDates.dec24"), closed: true },
             { day: t("locations.holidayDates.dec25"), closed: true },
             { day: t("locations.holidayDates.jan1"), closed: true },
+            { day: t("locations.holidayDates.feb1"), closed: true },
         ],
         [t]
     );

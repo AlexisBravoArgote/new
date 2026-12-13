@@ -452,9 +452,9 @@
                 "sun": "Domingo"
             },
             "holidayDates": {
-                "dec24": "24 de diciembre",
                 "dec25": "25 de diciembre",
-                "jan1": "1 de enero"
+                "jan1": "1 de enero",
+                "feb1": "1 de febrero"
             },
             "msg": {
                 "dc": "Hola quiero agendar una cita en Dental City.",

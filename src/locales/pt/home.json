@@ -445,9 +445,9 @@
             "sun": "Domingo"
         },
         "holidayDates": {
-            "dec24": "24 de dezembro",
             "dec25": "25 de dezembro",
-            "jan1": "1 de janeiro"
+            "jan1": "1 de janeiro",
+            "feb1": "1 de fevereiro"
         },
         "msg": {
             "dc": "Olá, gostaria de agendar uma consulta na Dental City.",

@@ -448,9 +448,9 @@
             "sun": "Sunday"
         },
         "holidayDates": {
-            "dec24": "December 24",
             "dec25": "December 25",
-            "jan1": "January 1"
+            "jan1": "January 1",
+            "feb1": "February 1"
         },
         "msg": {
             "dc": "Hello, I would like to book an appointment at Dental City.",
