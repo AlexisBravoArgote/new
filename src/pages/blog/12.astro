@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import BlogPost12 from '../../components-react/blog-posts/12.jsx';
+import { buildBlogKeywords } from '../../lib/blog-seo.js';
+import { buildJsonLd, blogPostingSchema, breadcrumbSchema, dentalClinicOrganization } from '../../lib/seo.js';
+const blanqueamiento = '/assets/blanqueamiento.jpg';
+
+const post = {
+    id: "12",
+    title: "Review: blanqueamiento con Polus de Beyond",
+    excerpt: "Qué dice la evidencia de laboratorio y la patente del equipo sobre el blanqueamiento con luz y ultrasonido, y por qué es una buena opción en consulta.",
+    cover: blanqueamiento,
+    category: "Estética",
+    tags: ["Blanqueamiento", "Polus", "Beyond"],
+    date: "2026-12-28",
+};
+
+const articleSchema = blogPostingSchema(post);
+const structuredData = buildJsonLd(
+    dentalClinicOrganization(),
+    breadcrumbSchema([
+        { name: "Inicio", path: "/" },
+        { name: "Blog", path: "/blog" },
+        { name: post.title, path: `/blog/${post.id}` },
+    ]),
+    articleSchema
+);
+
+---
+
+<Layout
+    title={post.title}
+    description={post.excerpt}
+    keywords={buildBlogKeywords(post)}
+    image={`https://dentalcity.mx${post.cover}`}
+    type="article"
+    structuredData={structuredData}
+    publishedTime={post.date}
+    modifiedTime={post.date}
+>
+    <BlogPost12 client:load />
+</Layout>
+
+<style>
+    @import "../../styles/global.css";
+</style>

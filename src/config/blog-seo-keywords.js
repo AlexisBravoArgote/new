@@ -99,4 +99,13 @@ export const BLOG_SEO_KEYWORDS = {
         "emergencias dentales deportivas",
         "clínica dental deportiva",
     ],
+    "12": [
+        "blanqueamiento Polus Beyond",
+        "blanqueamiento con ultrasonido",
+        "blanqueamiento dental Zapopan",
+        "Polus de Beyond Dental City",
+        "blanqueamiento luz y ultrasonido",
+        "review blanqueamiento Polus",
+        "blanqueamiento dental Guadalajara",
+    ],
 };

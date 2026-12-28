@@ -60,6 +60,7 @@ const ALL_POSTS = [
     { id: "9", title: "Filantropía: apoyo al Centro de Ayuda Integral Sagrado Corazón, A.C.", excerpt: "Dental City donó atención y material para apoyar a las hermanas del Centro de Ayuda Integral, Sagrado Corazón, A.C., reforzando nuestra misión social.", cover: sagradocorazon, category: "Filantropía", tags: ["Comunidad", "Voluntariado"], date: "2025-06-15" },
     { id: "10", title: "Filantropía: jornada gratuita para niñas y niños del CENDI ", excerpt: "En alianza con una asociación local, brindamos limpiezas, extracciones y revisiones sin costo, promoviendo salud oral inclusiva.", cover: cendi, category: "Filantropía", tags: ["Inclusión", "Infancia"], date: "2025-10-18" },
     { id: "11", title: "Alianza: Dental City, clínica dental oficial del Club Atlas FC de Guadalajara", excerpt: "La plantilla y administración del Atlas confían su salud bucal a nuestro equipo. Conoce cómo coordinamos diagnósticos, prevención y emergencias deportivas.", cover: atlas1, category: "Alianza", tags: ["Deporte", "Atlas FC"], date: "2025-09-05" },
+    { id: "12", title: "Review: blanqueamiento con Polus de Beyond", excerpt: "Qué dice la evidencia de laboratorio y la patente del equipo sobre el blanqueamiento con luz y ultrasonido.", cover: blanqueamiento, category: "Estética", tags: ["Blanqueamiento", "Polus"], date: "2026-12-28" },
 ];
 
 /* ------------------------- Tarjeta de Post ------------------------- */
