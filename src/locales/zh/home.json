@@ -580,7 +580,7 @@
         "yearsBadgeAria": "Dental City 27 年专业经验"
     },
     "itero": {
-        "eyebrow": "数字化技术",
+        "eyebrow": "牙科技术",
         "title": "iTero Element 5D Plus",
         "subtitle": "萨波潘诊所配备的新一代口内扫描仪：无需取模的 3D 数字印模、无辐射的早期龋齿辅助检测，并可在治疗前模拟您的笑容。",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "预约数字扫描",
         "ctaTreatment": "了解口内扫描",
         "waMessage": "您好 👋 我想在 Dental City 预约 iTero Element 5D Plus 数字扫描。"
+    },
+
+    "polus": {
+        "eyebrow": "机器人美白",
+        "title": "BEYOND Polus",
+        "subtitle": "机器人辅助牙齿美白，敏感极低：只需 2 次、每次 10 分钟，牙齿明显更白——就在我们位于萨波潘的牙科诊所。",
+        "paragraphs": [
+            "BEYOND 的 Polus Advanced Ultra 是一台机器人牙齿美白加速仪。它的电动机械臂将灯头对准您的整排牙齿，结合蓝色 LED 光、卤素光和超声波，快速、均匀、可控地激活美白凝胶。",
+            "与传统灯不同，它的 LightBridge 系统通过数千根光纤过滤光线，去除热量、红外线和紫外线。光线保持在接近体温的水平，牙齿不会过热或脱水，因此敏感极低。",
+            "整个美白在同一次就诊中完成 2 次、每次 10 分钟，中间更换凝胶。治疗前我们会检查并保护您的牙齿和牙龈，确保安全舒适。"
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 次 × 10 分钟",
+            "敏感极低",
+            "无紫外线冷光"
+        ],
+        "featuresTitle": "与众不同之处",
+        "features": [
+            {
+                "title": "敏感极低",
+                "description": "过滤后的光线不产生热量和紫外线，照射时间短，牙齿不会过热或脱水。"
+            },
+            {
+                "title": "超声波 + LED 与卤素光",
+                "description": "超声波帮助凝胶渗入牙釉质，蓝光（480–520 nm）加快其对色斑的作用。"
+            },
+            {
+                "title": "只需 2 次、每次 10 分钟",
+                "description": "整个美白一次就诊即可完成，第一次后即可看到效果。"
+            },
+            {
+                "title": "精准机械臂",
+                "description": "电动灯头贴合您的牙弓弧度，让光线均匀照到每颗牙齿，并根据您的情况调整强度。"
+            }
+        ],
+        "imageTitle": "我们的美白机器人",
+        "imageAlt": "Dental City 的 BEYOND Polus 蓝光牙齿美白机器人",
+        "imageNote": "示意图",
+        "compare": {
+            "title": "为什么比传统美白更好？",
+            "traditionalLabel": "传统美白",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "敏感",
+                    "traditional": "常见，因灯光发热和长时间照射",
+                    "polus": "极低：过滤冷光，疗程短"
+                },
+                {
+                    "label": "时间",
+                    "traditional": "疗程长，或需在家佩戴牙套数周",
+                    "polus": "一次就诊，2 次、每次 10 分钟"
+                },
+                {
+                    "label": "技术",
+                    "traditional": "仅用凝胶，或使用发热并含紫外线的灯",
+                    "polus": "超声波 + LED 与卤素光，无热量、无紫外线"
+                },
+                {
+                    "label": "效果",
+                    "traditional": "较慢，有时不均匀",
+                    "polus": "整排牙齿均匀，第一次后即可见效"
+                }
+            ]
+        },
+        "ctaWhatsapp": "预约美白",
+        "ctaTreatment": "查看牙齿美白",
+        "waMessage": "您好 👋 我想在 Dental City 预约 BEYOND Polus 机器人美白。"
     },
 
     "doctorVideos": {

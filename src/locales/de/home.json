@@ -580,7 +580,7 @@
         "yearsBadgeAria": "27 Jahre Erfahrung bei Dental City"
     },
     "itero": {
-        "eyebrow": "DIGITALE TECHNOLOGIE",
+        "eyebrow": "DENTALTECHNOLOGIE",
         "title": "iTero Element 5D Plus",
         "subtitle": "Ein Intraoralscanner der neuesten Generation in unserer Zahnklinik in Zapopan: digitale 3D-Abformungen ohne Abdrucklöffel, Unterstützung bei der frühen Kariesdiagnose ohne Strahlung und eine Simulation Ihres Lächelns vor Behandlungsbeginn.",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "Digitalen Scan buchen",
         "ctaTreatment": "Intraoralen Scan ansehen",
         "waMessage": "Hallo 👋 ich möchte einen digitalen Scan mit dem iTero Element 5D Plus bei Dental City buchen."
+    },
+
+    "polus": {
+        "eyebrow": "ROBOTERGESTÜTZTES BLEACHING",
+        "title": "BEYOND Polus",
+        "subtitle": "Robotergestützte Zahnaufhellung mit minimaler Empfindlichkeit: sichtbar hellere Zähne in nur 2 Sitzungen à 10 Minuten, in unserer Zahnklinik in Zapopan.",
+        "paragraphs": [
+            "Der Polus Advanced Ultra von BEYOND ist ein robotischer Bleaching-Beschleuniger. Sein motorisierter Arm positioniert den Kopf vor Ihrem ganzen Lächeln und kombiniert blaues LED-Licht, Halogenlicht und Ultraschall, um das Bleaching-Gel schnell, gleichmäßig und kontrolliert zu aktivieren.",
+            "Anders als herkömmliche Lampen filtert sein LightBridge-System das Licht durch Tausende Glasfasern und entfernt Wärme, Infrarot- und UV-Strahlung. Das Licht bleibt nahe der Körpertemperatur, sodass der Zahn weder überhitzt noch austrocknet – deshalb ist die Empfindlichkeit minimal.",
+            "Das gesamte Bleaching dauert 2 Sitzungen à 10 Minuten in einem Termin, mit frischem Gel dazwischen. Vorher untersuchen und schützen wir Ihre Zähne und Ihr Zahnfleisch, damit die Behandlung sicher und angenehm ist."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 × 10 Min.",
+            "Minimale Empfindlichkeit",
+            "Kaltlicht ohne UV"
+        ],
+        "featuresTitle": "Was ihn besonders macht",
+        "features": [
+            {
+                "title": "Minimale Empfindlichkeit",
+                "description": "Das gefilterte Licht erzeugt weder Wärme noch UV und die Einwirkzeit ist kurz – der Zahn überhitzt nicht und trocknet nicht aus."
+            },
+            {
+                "title": "Ultraschall + LED- und Halogenlicht",
+                "description": "Ultraschall hilft dem Gel, in den Zahnschmelz einzudringen, und blaues Licht (480–520 nm) beschleunigt seine Wirkung auf Verfärbungen."
+            },
+            {
+                "title": "Nur 2 Sitzungen à 10 Minuten",
+                "description": "Das gesamte Bleaching erfolgt in einem einzigen Termin, mit sichtbaren Ergebnissen ab der ersten Sitzung."
+            },
+            {
+                "title": "Präziser Roboterarm",
+                "description": "Der motorisierte Kopf folgt der Kurve Ihres Zahnbogens, damit das Licht alle Zähne gleichmäßig erreicht; die Intensität wird an Ihren Fall angepasst."
+            }
+        ],
+        "imageTitle": "Unser Bleaching-Roboter",
+        "imageAlt": "BEYOND Polus Bleaching-Roboter mit blauem Licht bei Dental City",
+        "imageNote": "Symbolbild",
+        "compare": {
+            "title": "Warum ist es besser als ein herkömmliches Bleaching?",
+            "traditionalLabel": "Herkömmliches Bleaching",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "Empfindlichkeit",
+                    "traditional": "Häufig, durch Lampenwärme und lange Einwirkzeiten",
+                    "polus": "Minimal: gefiltertes Kaltlicht und kurze Sitzungen"
+                },
+                {
+                    "label": "Zeit",
+                    "traditional": "Lange Sitzungen oder wochenlang Schienen zu Hause",
+                    "polus": "2 Sitzungen à 10 Minuten in einem Termin"
+                },
+                {
+                    "label": "Technologie",
+                    "traditional": "Nur Gel oder Lampen mit Wärme und UV",
+                    "polus": "Ultraschall + LED- und Halogenlicht, ohne Wärme oder UV"
+                },
+                {
+                    "label": "Ergebnis",
+                    "traditional": "Langsamer und manchmal ungleichmäßig",
+                    "polus": "Gleichmäßig im ganzen Lächeln und ab der ersten Sitzung sichtbar"
+                }
+            ]
+        },
+        "ctaWhatsapp": "Bleaching buchen",
+        "ctaTreatment": "Zahnaufhellung ansehen",
+        "waMessage": "Hallo 👋 ich möchte ein Bleaching mit dem BEYOND Polus Roboter bei Dental City buchen."
     },
 
     "doctorVideos": {

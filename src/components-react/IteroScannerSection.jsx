@@ -71,7 +71,7 @@ export default function IteroScannerSection({ className = "" }) {
             <Container className="relative">
                 <div className="text-center">
                     <p className="section-eyebrow mb-4">
-                        {t("itero.eyebrow", { defaultValue: "TECNOLOGÍA DIGITAL" })}
+                        {t("itero.eyebrow", { defaultValue: "TECNOLOGÍA DENTAL" })}
                     </p>
                     <div className="relative inline-block">
                         <h2 className="font-display text-2xl font-semibold md:text-4xl">

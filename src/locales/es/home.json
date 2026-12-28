@@ -594,7 +594,7 @@
         },
     
         "itero": {
-            "eyebrow": "TECNOLOGÍA DIGITAL",
+            "eyebrow": "TECNOLOGÍA DENTAL",
             "title": "iTero Element 5D Plus",
             "subtitle": "Escáner intraoral de última generación en nuestra clínica dental en Zapopan: impresiones digitales 3D sin moldes, apoyo en la detección temprana de caries sin radiación y simulación de tu sonrisa antes de comenzar.",
             "paragraphs": [
@@ -631,6 +631,75 @@
             "ctaWhatsapp": "Agendar mi escaneo digital",
             "ctaTreatment": "Ver escaneo intraoral",
             "waMessage": "Hola 👋 me gustaría agendar un escaneo digital con el iTero Element 5D Plus en Dental City."
+        },
+
+        "polus": {
+            "eyebrow": "BLANQUEAMIENTO CON ROBOT",
+            "title": "Polus de Beyond",
+            "subtitle": "Blanqueamiento dental asistido por robot con mínima sensibilidad: dientes visiblemente más blancos en solo 2 sesiones de 10 minutos, en nuestra clínica dental en Zapopan.",
+            "paragraphs": [
+                "El Polus Advanced Ultra de BEYOND es un robot acelerador de blanqueamiento dental. Su brazo motorizado coloca el cabezal frente a toda tu sonrisa y combina luz LED azul, luz halógena y ultrasonido para activar el gel blanqueador de forma rápida, uniforme y controlada.",
+                "A diferencia de las lámparas tradicionales, su sistema LightBridge filtra la luz con miles de fibras ópticas y elimina el calor, el infrarrojo y los rayos UV. La luz se mantiene cerca de la temperatura corporal, así el diente no se sobrecalienta ni se deshidrata: por eso la sensibilidad es mínima.",
+                "Todo el blanqueamiento son 2 sesiones de 10 minutos en la misma cita, renovando el gel entre una y otra. Antes revisamos tus dientes y encías y las protegemos para que el tratamiento sea seguro y cómodo."
+            ],
+            "chips": [
+                "BEYOND Polus Advanced Ultra",
+                "2 sesiones de 10 min",
+                "Mínima sensibilidad",
+                "Luz fría sin UV"
+            ],
+            "featuresTitle": "Qué lo hace diferente",
+            "features": [
+                {
+                    "title": "Mínima sensibilidad",
+                    "description": "La luz filtrada no genera calor ni rayos UV y la exposición es corta, así que el diente no se sobrecalienta ni se deshidrata."
+                },
+                {
+                    "title": "Ultrasonido + luz LED y halógena",
+                    "description": "El ultrasonido ayuda a que el gel penetre en el esmalte y la luz azul (480–520 nm) acelera su acción sobre las manchas."
+                },
+                {
+                    "title": "Solo 2 sesiones de 10 minutos",
+                    "description": "Todo el blanqueamiento se hace en una sola cita, con resultados visibles desde la primera sesión."
+                },
+                {
+                    "title": "Brazo robótico de precisión",
+                    "description": "El cabezal motorizado sigue la curva de tu arcada para que la luz llegue por igual a todos los dientes, y su intensidad se ajusta a tu caso."
+                }
+            ],
+            "imageTitle": "Nuestro robot de blanqueamiento",
+            "imageAlt": "Robot de blanqueamiento dental Polus de Beyond con luz azul en Dental City",
+            "imageNote": "Imagen ilustrativa",
+            "compare": {
+                "title": "¿Por qué es mejor que un blanqueamiento tradicional?",
+                "traditionalLabel": "Blanqueamiento tradicional",
+                "polusLabel": "Polus de Beyond",
+                "rows": [
+                    {
+                        "label": "Sensibilidad",
+                        "traditional": "Frecuente, por el calor de la lámpara y las exposiciones largas",
+                        "polus": "Mínima: luz fría filtrada y sesiones cortas"
+                    },
+                    {
+                        "label": "Tiempo",
+                        "traditional": "Sesiones largas o semanas usando guardas en casa",
+                        "polus": "2 sesiones de 10 minutos en una sola cita"
+                    },
+                    {
+                        "label": "Tecnología",
+                        "traditional": "Solo gel, o lámparas que generan calor y rayos UV",
+                        "polus": "Ultrasonido + luz LED y halógena, sin calor ni UV"
+                    },
+                    {
+                        "label": "Resultado",
+                        "traditional": "Más lento y a veces disparejo",
+                        "polus": "Uniforme en toda la sonrisa y visible desde la primera sesión"
+                    }
+                ]
+            },
+            "ctaWhatsapp": "Agendar mi blanqueamiento",
+            "ctaTreatment": "Ver blanqueamiento dental",
+            "waMessage": "Hola 👋 me gustaría agendar un blanqueamiento con el robot Polus de Beyond en Dental City."
         },
 
         "doctorVideos": {

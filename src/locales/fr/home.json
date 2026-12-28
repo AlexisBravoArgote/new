@@ -580,7 +580,7 @@
         "yearsBadgeAria": "27 ans d'expérience chez Dental City"
     },
     "itero": {
-        "eyebrow": "TECHNOLOGIE NUMÉRIQUE",
+        "eyebrow": "TECHNOLOGIE DENTAIRE",
         "title": "iTero Element 5D Plus",
         "subtitle": "Un scanner intraoral de dernière génération dans notre clinique dentaire à Zapopan : empreintes numériques 3D sans moulage, aide à la détection précoce des caries sans radiation et simulation de votre sourire avant de commencer.",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "Réserver mon scan numérique",
         "ctaTreatment": "Voir le scan intraoral",
         "waMessage": "Bonjour 👋 je souhaite réserver un scan numérique avec l'iTero Element 5D Plus à Dental City."
+    },
+
+    "polus": {
+        "eyebrow": "BLANCHIMENT ROBOTISÉ",
+        "title": "BEYOND Polus",
+        "subtitle": "Blanchiment dentaire assisté par robot avec une sensibilité minimale : des dents visiblement plus blanches en seulement 2 séances de 10 minutes, dans notre clinique dentaire à Zapopan.",
+        "paragraphs": [
+            "Le Polus Advanced Ultra de BEYOND est un robot accélérateur de blanchiment dentaire. Son bras motorisé place la tête face à tout votre sourire et combine lumière LED bleue, lumière halogène et ultrasons pour activer le gel blanchissant de manière rapide, uniforme et contrôlée.",
+            "Contrairement aux lampes traditionnelles, son système LightBridge filtre la lumière à travers des milliers de fibres optiques et élimine la chaleur, les infrarouges et les UV. La lumière reste proche de la température du corps : la dent ne surchauffe pas et ne se déshydrate pas, d'où une sensibilité minimale.",
+            "Le blanchiment complet se fait en 2 séances de 10 minutes lors du même rendez-vous, en renouvelant le gel entre les deux. Au préalable, nous examinons et protégeons vos dents et vos gencives pour un traitement sûr et confortable."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 séances de 10 min",
+            "Sensibilité minimale",
+            "Lumière froide sans UV"
+        ],
+        "featuresTitle": "Ce qui le rend différent",
+        "features": [
+            {
+                "title": "Sensibilité minimale",
+                "description": "La lumière filtrée ne produit ni chaleur ni UV et l'exposition est courte : la dent ne surchauffe pas et ne se déshydrate pas."
+            },
+            {
+                "title": "Ultrasons + lumière LED et halogène",
+                "description": "Les ultrasons aident le gel à pénétrer l'émail et la lumière bleue (480–520 nm) accélère son action sur les taches."
+            },
+            {
+                "title": "Seulement 2 séances de 10 minutes",
+                "description": "Tout le blanchiment se fait en un seul rendez-vous, avec des résultats visibles dès la première séance."
+            },
+            {
+                "title": "Bras robotisé de précision",
+                "description": "La tête motorisée suit la courbe de votre arcade pour que la lumière atteigne toutes les dents de façon égale, avec une intensité adaptée à votre cas."
+            }
+        ],
+        "imageTitle": "Notre robot de blanchiment",
+        "imageAlt": "Robot de blanchiment dentaire BEYOND Polus à lumière bleue chez Dental City",
+        "imageNote": "Image d'illustration",
+        "compare": {
+            "title": "Pourquoi est-ce mieux qu'un blanchiment traditionnel ?",
+            "traditionalLabel": "Blanchiment traditionnel",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "Sensibilité",
+                    "traditional": "Fréquente, à cause de la chaleur de la lampe et des expositions longues",
+                    "polus": "Minimale : lumière froide filtrée et séances courtes"
+                },
+                {
+                    "label": "Durée",
+                    "traditional": "Longues séances ou des semaines de gouttières à domicile",
+                    "polus": "2 séances de 10 minutes en un seul rendez-vous"
+                },
+                {
+                    "label": "Technologie",
+                    "traditional": "Gel seul, ou lampes qui produisent chaleur et UV",
+                    "polus": "Ultrasons + lumière LED et halogène, sans chaleur ni UV"
+                },
+                {
+                    "label": "Résultat",
+                    "traditional": "Plus lent et parfois irrégulier",
+                    "polus": "Uniforme sur tout le sourire et visible dès la première séance"
+                }
+            ]
+        },
+        "ctaWhatsapp": "Réserver mon blanchiment",
+        "ctaTreatment": "Voir le blanchiment dentaire",
+        "waMessage": "Bonjour 👋 je souhaite réserver un blanchiment avec le robot BEYOND Polus chez Dental City."
     },
 
     "doctorVideos": {

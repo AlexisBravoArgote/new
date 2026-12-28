@@ -580,7 +580,7 @@
         "yearsBadgeAria": "27 anni di esperienza in Dental City"
     },
     "itero": {
-        "eyebrow": "TECNOLOGIA DIGITALE",
+        "eyebrow": "TECNOLOGIA DENTALE",
         "title": "iTero Element 5D Plus",
         "subtitle": "Uno scanner intraorale di ultima generazione nella nostra clinica dentale a Zapopan: impronte digitali 3D senza paste, supporto alla diagnosi precoce della carie senza radiazioni e simulazione del tuo sorriso prima di iniziare.",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "Prenota la mia scansione digitale",
         "ctaTreatment": "Vedi la scansione intraorale",
         "waMessage": "Ciao 👋 vorrei prenotare una scansione digitale con l'iTero Element 5D Plus a Dental City."
+    },
+
+    "polus": {
+        "eyebrow": "SBIANCAMENTO ROBOTIZZATO",
+        "title": "BEYOND Polus",
+        "subtitle": "Sbiancamento dentale assistito da robot con sensibilità minima: denti visibilmente più bianchi in sole 2 sessioni da 10 minuti, nella nostra clinica dentale a Zapopan.",
+        "paragraphs": [
+            "Il Polus Advanced Ultra di BEYOND è un robot acceleratore di sbiancamento dentale. Il suo braccio motorizzato posiziona la testa davanti a tutto il sorriso e combina luce LED blu, luce alogena e ultrasuoni per attivare il gel sbiancante in modo rapido, uniforme e controllato.",
+            "A differenza delle lampade tradizionali, il sistema LightBridge filtra la luce attraverso migliaia di fibre ottiche ed elimina calore, infrarossi e raggi UV. La luce resta vicina alla temperatura corporea, così il dente non si surriscalda né si disidrata: per questo la sensibilità è minima.",
+            "Lo sbiancamento completo prevede 2 sessioni da 10 minuti nello stesso appuntamento, rinnovando il gel tra una e l'altra. Prima controlliamo e proteggiamo denti e gengive perché il trattamento sia sicuro e confortevole."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 sessioni da 10 min",
+            "Sensibilità minima",
+            "Luce fredda senza UV"
+        ],
+        "featuresTitle": "Cosa lo rende diverso",
+        "features": [
+            {
+                "title": "Sensibilità minima",
+                "description": "La luce filtrata non produce calore né UV e l'esposizione è breve: il dente non si surriscalda né si disidrata."
+            },
+            {
+                "title": "Ultrasuoni + luce LED e alogena",
+                "description": "Gli ultrasuoni aiutano il gel a penetrare nello smalto e la luce blu (480–520 nm) accelera la sua azione sulle macchie."
+            },
+            {
+                "title": "Solo 2 sessioni da 10 minuti",
+                "description": "Tutto lo sbiancamento si esegue in un solo appuntamento, con risultati visibili dalla prima sessione."
+            },
+            {
+                "title": "Braccio robotico di precisione",
+                "description": "La testa motorizzata segue la curva dell'arcata perché la luce raggiunga tutti i denti in modo uniforme, con intensità adattata al tuo caso."
+            }
+        ],
+        "imageTitle": "Il nostro robot di sbiancamento",
+        "imageAlt": "Robot di sbiancamento dentale BEYOND Polus con luce blu da Dental City",
+        "imageNote": "Immagine illustrativa",
+        "compare": {
+            "title": "Perché è meglio di uno sbiancamento tradizionale?",
+            "traditionalLabel": "Sbiancamento tradizionale",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "Sensibilità",
+                    "traditional": "Frequente, per il calore della lampada e le esposizioni lunghe",
+                    "polus": "Minima: luce fredda filtrata e sessioni brevi"
+                },
+                {
+                    "label": "Tempo",
+                    "traditional": "Sessioni lunghe o settimane di mascherine a casa",
+                    "polus": "2 sessioni da 10 minuti in un solo appuntamento"
+                },
+                {
+                    "label": "Tecnologia",
+                    "traditional": "Solo gel, o lampade che producono calore e UV",
+                    "polus": "Ultrasuoni + luce LED e alogena, senza calore né UV"
+                },
+                {
+                    "label": "Risultato",
+                    "traditional": "Più lento e a volte non uniforme",
+                    "polus": "Uniforme su tutto il sorriso e visibile dalla prima sessione"
+                }
+            ]
+        },
+        "ctaWhatsapp": "Prenota il mio sbiancamento",
+        "ctaTreatment": "Vedi sbiancamento dentale",
+        "waMessage": "Ciao 👋 vorrei prenotare uno sbiancamento con il robot BEYOND Polus da Dental City."
     },
 
     "doctorVideos": {

@@ -580,7 +580,7 @@
         "yearsBadgeAria": "27 anos de experiência na Dental City"
     },
     "itero": {
-        "eyebrow": "TECNOLOGIA DIGITAL",
+        "eyebrow": "TECNOLOGIA DENTAL",
         "title": "iTero Element 5D Plus",
         "subtitle": "Escâner intraoral de última geração na nossa clínica odontológica em Zapopan: moldagens digitais 3D sem massas, apoio à detecção precoce de cáries sem radiação e simulação do seu sorriso antes de começar.",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "Agendar meu escaneamento digital",
         "ctaTreatment": "Ver escaneamento intraoral",
         "waMessage": "Olá 👋 gostaria de agendar um escaneamento digital com o iTero Element 5D Plus na Dental City."
+    },
+
+    "polus": {
+        "eyebrow": "CLAREAMENTO COM ROBÔ",
+        "title": "BEYOND Polus",
+        "subtitle": "Clareamento dental assistido por robô com sensibilidade mínima: dentes visivelmente mais brancos em apenas 2 sessões de 10 minutos, na nossa clínica odontológica em Zapopan.",
+        "paragraphs": [
+            "O Polus Advanced Ultra da BEYOND é um robô acelerador de clareamento dental. Seu braço motorizado posiciona o cabeçote diante de todo o seu sorriso e combina luz LED azul, luz halógena e ultrassom para ativar o gel clareador de forma rápida, uniforme e controlada.",
+            "Diferente das lâmpadas tradicionais, o sistema LightBridge filtra a luz por milhares de fibras ópticas e elimina o calor, o infravermelho e os raios UV. A luz fica próxima da temperatura do corpo, então o dente não superaquece nem desidrata: por isso a sensibilidade é mínima.",
+            "Todo o clareamento são 2 sessões de 10 minutos na mesma consulta, renovando o gel entre uma e outra. Antes, avaliamos e protegemos seus dentes e gengivas para que o tratamento seja seguro e confortável."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 sessões de 10 min",
+            "Sensibilidade mínima",
+            "Luz fria sem UV"
+        ],
+        "featuresTitle": "O que o torna diferente",
+        "features": [
+            {
+                "title": "Sensibilidade mínima",
+                "description": "A luz filtrada não gera calor nem UV e a exposição é curta, então o dente não superaquece nem desidrata."
+            },
+            {
+                "title": "Ultrassom + luz LED e halógena",
+                "description": "O ultrassom ajuda o gel a penetrar no esmalte e a luz azul (480–520 nm) acelera sua ação sobre as manchas."
+            },
+            {
+                "title": "Apenas 2 sessões de 10 minutos",
+                "description": "Todo o clareamento é feito em uma única consulta, com resultados visíveis desde a primeira sessão."
+            },
+            {
+                "title": "Braço robótico de precisão",
+                "description": "O cabeçote motorizado acompanha a curva da sua arcada para que a luz chegue igualmente a todos os dentes, com intensidade ajustada ao seu caso."
+            }
+        ],
+        "imageTitle": "Nosso robô de clareamento",
+        "imageAlt": "Robô de clareamento dental BEYOND Polus com luz azul na Dental City",
+        "imageNote": "Imagem ilustrativa",
+        "compare": {
+            "title": "Por que é melhor que um clareamento tradicional?",
+            "traditionalLabel": "Clareamento tradicional",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "Sensibilidade",
+                    "traditional": "Frequente, pelo calor da lâmpada e exposições longas",
+                    "polus": "Mínima: luz fria filtrada e sessões curtas"
+                },
+                {
+                    "label": "Tempo",
+                    "traditional": "Sessões longas ou semanas usando moldeiras em casa",
+                    "polus": "2 sessões de 10 minutos em uma única consulta"
+                },
+                {
+                    "label": "Tecnologia",
+                    "traditional": "Só gel, ou lâmpadas que geram calor e UV",
+                    "polus": "Ultrassom + luz LED e halógena, sem calor nem UV"
+                },
+                {
+                    "label": "Resultado",
+                    "traditional": "Mais lento e às vezes irregular",
+                    "polus": "Uniforme em todo o sorriso e visível desde a primeira sessão"
+                }
+            ]
+        },
+        "ctaWhatsapp": "Agendar meu clareamento",
+        "ctaTreatment": "Ver clareamento dental",
+        "waMessage": "Olá 👋 gostaria de agendar um clareamento com o robô BEYOND Polus na Dental City."
     },
 
     "doctorVideos": {

@@ -580,7 +580,7 @@
         "yearsBadgeAria": "Dental City 27년의 경험"
     },
     "itero": {
-        "eyebrow": "디지털 기술",
+        "eyebrow": "치과 기술",
         "title": "iTero Element 5D Plus",
         "subtitle": "사포판 치과에 도입한 최신 구강 스캐너입니다. 본뜨기 없는 3D 디지털 인상, 방사선 없는 초기 충치 검출 지원, 치료 전 미소 시뮬레이션을 제공합니다.",
         "paragraphs": [
@@ -617,6 +617,75 @@
         "ctaWhatsapp": "디지털 스캔 예약하기",
         "ctaTreatment": "구강 스캔 보기",
         "waMessage": "안녕하세요 👋 Dental City에서 iTero Element 5D Plus 디지털 스캔을 예약하고 싶습니다."
+    },
+
+    "polus": {
+        "eyebrow": "로봇 미백",
+        "title": "BEYOND Polus",
+        "subtitle": "시림을 최소화한 로봇 보조 치아 미백: 10분씩 단 2회로 눈에 띄게 하얀 치아를, 사포판의 저희 치과에서 만나보세요.",
+        "paragraphs": [
+            "BEYOND의 Polus Advanced Ultra는 로봇형 치아 미백 가속기입니다. 전동 암이 헤드를 치아 전체 앞에 위치시키고 청색 LED 광, 할로겐 광, 초음파를 결합해 미백 젤을 빠르고 균일하게, 정밀하게 활성화합니다.",
+            "기존 램프와 달리 LightBridge 시스템이 수천 개의 광섬유로 빛을 걸러 열, 적외선, 자외선을 제거합니다. 빛이 체온에 가까운 온도로 유지되어 치아가 과열되거나 건조해지지 않아 시림이 최소화됩니다.",
+            "미백은 한 번의 내원에서 10분씩 2회 진행하며, 사이에 젤을 교체합니다. 시술 전 치아와 잇몸을 검사하고 보호해 안전하고 편안하게 진행합니다."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "10분 × 2회",
+            "시림 최소화",
+            "UV 없는 냉광"
+        ],
+        "featuresTitle": "무엇이 다른가요",
+        "features": [
+            {
+                "title": "시림 최소화",
+                "description": "필터링된 빛은 열과 자외선을 내지 않고 노출 시간도 짧아 치아가 과열되거나 건조해지지 않습니다."
+            },
+            {
+                "title": "초음파 + LED·할로겐 광",
+                "description": "초음파가 젤이 법랑질에 스며들도록 돕고, 청색광(480–520 nm)이 착색에 대한 작용을 가속합니다."
+            },
+            {
+                "title": "10분씩 단 2회",
+                "description": "미백 전체를 한 번의 내원으로 마치며, 첫 회부터 효과가 보입니다."
+            },
+            {
+                "title": "정밀 로봇 암",
+                "description": "전동 헤드가 치열의 곡선을 따라 모든 치아에 빛이 고르게 닿도록 하며, 강도는 환자에 맞게 조절합니다."
+            }
+        ],
+        "imageTitle": "저희 미백 로봇",
+        "imageAlt": "Dental City의 청색광 치아 미백 로봇 BEYOND Polus",
+        "imageNote": "참고 이미지",
+        "compare": {
+            "title": "기존 미백보다 좋은 이유",
+            "traditionalLabel": "기존 미백",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "시림",
+                    "traditional": "램프 열과 긴 노출로 흔히 발생",
+                    "polus": "최소화: 필터링된 냉광과 짧은 시술"
+                },
+                {
+                    "label": "시간",
+                    "traditional": "긴 시술 또는 집에서 몇 주간 트레이 착용",
+                    "polus": "한 번의 내원으로 10분씩 2회"
+                },
+                {
+                    "label": "기술",
+                    "traditional": "젤만 사용하거나 열과 자외선을 내는 램프",
+                    "polus": "초음파 + LED·할로겐 광, 열·자외선 없음"
+                },
+                {
+                    "label": "결과",
+                    "traditional": "느리고 때로 고르지 않음",
+                    "polus": "치아 전체가 고르고 첫 회부터 효과"
+                }
+            ]
+        },
+        "ctaWhatsapp": "미백 예약하기",
+        "ctaTreatment": "치아 미백 보기",
+        "waMessage": "안녕하세요 👋 Dental City에서 BEYOND Polus 로봇 미백을 예약하고 싶습니다."
     },
 
     "doctorVideos": {

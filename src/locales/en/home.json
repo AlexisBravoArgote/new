@@ -590,7 +590,7 @@
         },
 
     "itero": {
-        "eyebrow": "DIGITAL TECHNOLOGY",
+        "eyebrow": "DENTAL TECHNOLOGY",
         "title": "iTero Element 5D Plus",
         "subtitle": "A latest-generation intraoral scanner at our dental clinic in Zapopan: 3D digital impressions with no molds, support for early caries detection without radiation, and a simulation of your smile before you start.",
         "paragraphs": [
@@ -627,6 +627,75 @@
         "ctaWhatsapp": "Book my digital scan",
         "ctaTreatment": "See intraoral scanning",
         "waMessage": "Hello 👋 I would like to book a digital scan with the iTero Element 5D Plus at Dental City."
+    },
+
+    "polus": {
+        "eyebrow": "ROBOTIC WHITENING",
+        "title": "BEYOND Polus",
+        "subtitle": "Robot-assisted teeth whitening with minimal sensitivity: visibly whiter teeth in just 2 sessions of 10 minutes, at our dental clinic in Zapopan.",
+        "paragraphs": [
+            "BEYOND's Polus Advanced Ultra is a robotic teeth-whitening accelerator. Its motorized arm positions the head in front of your whole smile and combines blue LED light, halogen light and ultrasound to activate the whitening gel quickly, evenly and under control.",
+            "Unlike traditional lamps, its LightBridge system filters the light through thousands of optical fibers, removing heat, infrared and UV rays. The light stays close to body temperature, so the tooth doesn't overheat or dehydrate—which is why sensitivity is minimal.",
+            "The whole whitening takes 2 sessions of 10 minutes in the same appointment, with fresh gel between them. Beforehand we check and protect your teeth and gums so the treatment is safe and comfortable."
+        ],
+        "chips": [
+            "BEYOND Polus Advanced Ultra",
+            "2 × 10-min sessions",
+            "Minimal sensitivity",
+            "Cool light, no UV"
+        ],
+        "featuresTitle": "What makes it different",
+        "features": [
+            {
+                "title": "Minimal sensitivity",
+                "description": "The filtered light produces no heat or UV and exposure is short, so the tooth doesn't overheat or dehydrate."
+            },
+            {
+                "title": "Ultrasound + LED and halogen light",
+                "description": "Ultrasound helps the gel penetrate the enamel, and blue light (480–520 nm) speeds up its action on stains."
+            },
+            {
+                "title": "Just 2 sessions of 10 minutes",
+                "description": "The entire whitening is done in a single appointment, with visible results from the first session."
+            },
+            {
+                "title": "Precision robotic arm",
+                "description": "The motorized head follows the curve of your arch so light reaches every tooth evenly, and its intensity is adjusted to your case."
+            }
+        ],
+        "imageTitle": "Our whitening robot",
+        "imageAlt": "BEYOND Polus teeth-whitening robot with blue light at Dental City",
+        "imageNote": "Illustrative image",
+        "compare": {
+            "title": "Why is it better than traditional whitening?",
+            "traditionalLabel": "Traditional whitening",
+            "polusLabel": "BEYOND Polus",
+            "rows": [
+                {
+                    "label": "Sensitivity",
+                    "traditional": "Common, due to lamp heat and long exposures",
+                    "polus": "Minimal: filtered cool light and short sessions"
+                },
+                {
+                    "label": "Time",
+                    "traditional": "Long sessions or weeks wearing trays at home",
+                    "polus": "2 sessions of 10 minutes in one appointment"
+                },
+                {
+                    "label": "Technology",
+                    "traditional": "Gel only, or lamps that produce heat and UV",
+                    "polus": "Ultrasound + LED and halogen light, no heat or UV"
+                },
+                {
+                    "label": "Result",
+                    "traditional": "Slower and sometimes uneven",
+                    "polus": "Even across your smile and visible from the first session"
+                }
+            ]
+        },
+        "ctaWhatsapp": "Book my whitening",
+        "ctaTreatment": "See teeth whitening",
+        "waMessage": "Hello 👋 I'd like to book a whitening with the BEYOND Polus robot at Dental City."
     },
 
     "doctorVideos": {
