@@ -2,7 +2,7 @@ import React from "react";
 import TopBar from "../TopBar.jsx";
 import Footer from "../Footer.jsx";
 
-const blanqueamiento = "/assets/blanqueamiento.jpg";
+const polusCover = "/assets/polus-blog-cover.webp";
 const polus = "/assets/polus-beyond-blanqueamiento.webp";
 
 function Container({ children, className = "" }) {
@@ -59,7 +59,7 @@ export default function BlogPost12() {
         title: "Review: blanqueamiento con Polus de Beyond",
         excerpt:
             "El blanqueamiento dental profesional busca aclarar el tono del diente con peróxido de hidrógeno. El Polus de Beyond añade luz y ultrasonido para acelerar esa reacción. Esta revisión resume lo que muestran un estudio de laboratorio de la Universidad de Rochester y la patente del aparato.",
-        cover: blanqueamiento,
+        cover: polusCover,
         category: "Estética",
         tags: ["Blanqueamiento", "Polus", "Beyond", "Ultrasonido"],
         date: "2026-12-28",
