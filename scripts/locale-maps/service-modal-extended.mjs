@@ -79,12 +79,14 @@ export const PT_SERVICE_MODAL = {
         "Preço estimado: $33.000–$52.000 MXN pelo tratamento.",
     "Safe and effective teeth tone lightening.":
         "Clareamento dental seguro e eficaz.",
-    "In-clinic with BEYOND Polus and/or supervised at-home treatment.":
-        "Em consultório com BEYOND Polus e/ou supervisionado em casa.",
-    "Estimated time: 2 sessions of 10 min with BEYOND Polus.":
-        "Tempo estimado: 2 sessões de 10 min com BEYOND Polus.",
-    "Estimated price: $4,900 MXN (BEYOND Polus) / $1,500 MXN (touch-up).":
-        "Preço estimado: $4.900 MXN (BEYOND Polus) / $1.500 MXN (retoque).",
+    "Recommended: BEYOND Polus, $4,900 MXN.":
+        "Recomendado: BEYOND Polus, $4.900 MXN.",
+    "In-office Opalescence: $3,900 MXN.":
+        "Opalescence em consultório: $3.900 MXN.",
+    "At-home with trays: $3,900 MXN. Touch-up for at-home only: $1,500 MXN.":
+        "Em casa com moldeiras: $3.900 MXN. Retoque só do caseiro: $1.500 MXN.",
+    "Combined (in-office + at-home): quoted individually.":
+        "Combinado (consultório + casa): sob consulta.",
     "Ceramic or resin with minimal preparation (case-dependent).":
         "Cerâmica ou resina com preparo mínimo (conforme caso).",
     "Estimated time: 2–3 visits; 7–14 days lab work.":
@@ -237,12 +239,14 @@ export const HI_SERVICE_MODAL = {
         "अनुमानित मूल्य: उपचार के लिए $33,000–$52,000 MXN।",
     "Safe and effective teeth tone lightening.":
         "सुरक्षित और प्रभावी दाँतों का रंग हल्का करना।",
-    "In-clinic with BEYOND Polus and/or supervised at-home treatment.":
-        "BEYOND Polus के साथ क्लिनिक में और/या घर पर पर्यवेक्षित उपचार।",
-    "Estimated time: 2 sessions of 10 min with BEYOND Polus.":
-        "अनुमानित समय: BEYOND Polus के साथ 10 मिनट के 2 सत्र।",
-    "Estimated price: $4,900 MXN (BEYOND Polus) / $1,500 MXN (touch-up).":
-        "अनुमानित मूल्य: $4,900 MXN (BEYOND Polus) / $1,500 MXN (टच-अप)।",
+    "Recommended: BEYOND Polus, $4,900 MXN.":
+        "सुझाव: BEYOND Polus, $4,900 MXN।",
+    "In-office Opalescence: $3,900 MXN.":
+        "क्लिनिक में Opalescence: $3,900 MXN।",
+    "At-home with trays: $3,900 MXN. Touch-up for at-home only: $1,500 MXN.":
+        "ट्रे के साथ घर पर: $3,900 MXN। टच-अप सिर्फ़ घर वाले का: $1,500 MXN।",
+    "Combined (in-office + at-home): quoted individually.":
+        "संयुक्त (क्लिनिक + घर): अलग से कोटेशन।",
     "Ceramic or resin with minimal preparation (case-dependent).":
         "न्यूनतम तैयारी के साथ सिरेमिक या रेज़िन (केस पर निर्भर)।",
     "Estimated time: 2–3 visits; 7–14 days lab work.":
