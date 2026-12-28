@@ -51,7 +51,7 @@ function RobotArmIcon() {
 
 const FEATURE_ICONS = [SnowflakeIcon, WavesIcon, TimerIcon, RobotArmIcon];
 
-export default function PolusWhiteningSection({ className = "" }) {
+export default function PolusWhiteningSection({ className = "", showTreatmentCta = true }) {
     const { t } = useSiteCopy();
 
     const paragraphs = t("polus.paragraphs", { returnObjects: true, defaultValue: [] }) || [];
@@ -228,12 +228,14 @@ export default function PolusWhiteningSection({ className = "" }) {
                             <path d="M5 12h14M13 5l7 7-7 7" />
                         </svg>
                     </a>
+                    {showTreatmentCta && (
                     <a
                         href="/tratamientos/blanqueamientos"
                         className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#e4b892]/40 px-7 text-[15px] font-medium text-white/90 transition hover:border-[#e4b892]/70 hover:bg-[#e4b892]/10"
                     >
                         {t("polus.ctaTreatment", { defaultValue: "Ver blanqueamiento dental" })}
                     </a>
+                    )}
                 </div>
             </Container>
         </section>

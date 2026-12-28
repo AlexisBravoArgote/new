@@ -103,6 +103,8 @@ export const TREATMENT_SEO_KEYWORDS = {
         "blanqueamiento en consultorio",
         "kit blanqueamiento dental",
         "dientes más blancos",
+        "blanqueamiento Polus Beyond Zapopan",
+        "blanqueamiento dental con robot",
     ],
     carillas: [
         "carillas dentales Zapopan",

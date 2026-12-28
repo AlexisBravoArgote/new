@@ -79,12 +79,12 @@ export const PT_SERVICE_MODAL = {
         "Preço estimado: $33.000–$52.000 MXN pelo tratamento.",
     "Safe and effective teeth tone lightening.":
         "Clareamento dental seguro e eficaz.",
-    "In-clinic and/or supervised at-home treatment.":
-        "Tratamento em consultório e/ou supervisionado em casa.",
-    "Estimated time: 45–60 min per session.":
-        "Tempo estimado: 45–60 min por sessão.",
-    "Estimated price: $3,900 MXN (complete) / $1,500 MXN (touch-up).":
-        "Preço estimado: $3.900 MXN (completo) / $1.500 MXN (retoque).",
+    "In-clinic with BEYOND Polus and/or supervised at-home treatment.":
+        "Em consultório com BEYOND Polus e/ou supervisionado em casa.",
+    "Estimated time: 2 sessions of 10 min with BEYOND Polus.":
+        "Tempo estimado: 2 sessões de 10 min com BEYOND Polus.",
+    "Estimated price: $4,900 MXN (BEYOND Polus) / $1,500 MXN (touch-up).":
+        "Preço estimado: $4.900 MXN (BEYOND Polus) / $1.500 MXN (retoque).",
     "Ceramic or resin with minimal preparation (case-dependent).":
         "Cerâmica ou resina com preparo mínimo (conforme caso).",
     "Estimated time: 2–3 visits; 7–14 days lab work.":
@@ -237,12 +237,12 @@ export const HI_SERVICE_MODAL = {
         "अनुमानित मूल्य: उपचार के लिए $33,000–$52,000 MXN।",
     "Safe and effective teeth tone lightening.":
         "सुरक्षित और प्रभावी दाँतों का रंग हल्का करना।",
-    "In-clinic and/or supervised at-home treatment.":
-        "क्लिनिक में और/या घर पर पर्यवेक्षित उपचार।",
-    "Estimated time: 45–60 min per session.":
-        "अनुमानित समय: प्रति सत्र 45–60 मिनट।",
-    "Estimated price: $3,900 MXN (complete) / $1,500 MXN (touch-up).":
-        "अनुमानित मूल्य: $3,900 MXN (पूर्ण) / $1,500 MXN (टच-अप)।",
+    "In-clinic with BEYOND Polus and/or supervised at-home treatment.":
+        "BEYOND Polus के साथ क्लिनिक में और/या घर पर पर्यवेक्षित उपचार।",
+    "Estimated time: 2 sessions of 10 min with BEYOND Polus.":
+        "अनुमानित समय: BEYOND Polus के साथ 10 मिनट के 2 सत्र।",
+    "Estimated price: $4,900 MXN (BEYOND Polus) / $1,500 MXN (touch-up).":
+        "अनुमानित मूल्य: $4,900 MXN (BEYOND Polus) / $1,500 MXN (टच-अप)।",
     "Ceramic or resin with minimal preparation (case-dependent).":
         "न्यूनतम तैयारी के साथ सिरेमिक या रेज़िन (केस पर निर्भर)।",
     "Estimated time: 2–3 visits; 7–14 days lab work.":

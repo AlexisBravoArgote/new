@@ -22,6 +22,9 @@ import TopBar from "./TopBar.jsx";
 import Footer from "./Footer.jsx";
 import LanguageBoutique from "./LanguageBoutique.jsx";
 import KidsDoctorsCarouselSection from "./KidsDoctorsCarouselSection.jsx";
+import PolusWhiteningSection from "./PolusWhiteningSection.jsx";
+import { SiteCopyProvider } from "./SiteCopyContext.jsx";
+import esHome from "../locales/es/home.json";
 import "./i18n";
 
 const INVISALIGN_DEMO_VIDEO = "https://www.youtube.com/embed/p_q0G4GhMnI?rel=0";
@@ -507,6 +510,12 @@ export default function TreatmentContent({ slug }) {
                 {slug === "invisalign" && <InvisalignDemoVideo />}
 
                 {slug === "invisalign" && <InvisalignInstagramVideos />}
+
+                {slug === "blanqueamientos" && (
+                    <SiteCopyProvider copy={esHome} lang="es">
+                        <PolusWhiteningSection className="section-elevated" showTreatmentCta={false} />
+                    </SiteCopyProvider>
+                )}
 
                 {slug === "blanqueamientos" && <BlanqueamientoInstagramVideos />}
 

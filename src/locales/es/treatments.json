@@ -639,18 +639,18 @@
         },
         "blanqueamientos": {
             "pageTitle": "Blanqueamiento dental",
-            "heroSubtitle": "Aclara el color natural de tus dientes de forma segura y efectiva. Blanqueamiento en clínica y/o domiciliario supervisado en Dental City.",
+            "heroSubtitle": "Aclara el color natural de tus dientes de forma segura y efectiva. Blanqueamiento en clínica con el robot Polus de Beyond y/o domiciliario supervisado en Dental City.",
             "whatTitle": "¿Qué es el blanqueamiento dental?",
             "whatParagraphs": [
                 "El blanqueamiento dental es un procedimiento estético que aclara el color natural de los dientes, eliminando manchas y decoloraciones causadas por alimentos, bebidas, tabaco o el envejecimiento natural.",
-                "En Dental City ofrecemos tratamientos de blanqueamiento en clínica y/o domiciliario supervisado, adaptados a tus necesidades específicas. Utilizamos productos seguros y efectivos que proporcionan resultados visibles en poco tiempo."
+                "En Dental City el blanqueamiento en clínica se realiza con el Polus de Beyond, un robot de luz fría y ultrasonido con mínima sensibilidad, en solo 2 sesiones de 10 minutos. También ofrecemos blanqueamiento domiciliario supervisado, adaptado a tus necesidades."
             ],
-            "highlightPhrase": "en clínica y/o domiciliario supervisado",
+            "highlightPhrase": "Polus de Beyond",
             "processTitle": "Tipos de Blanqueamiento",
             "steps": [
                 {
-                    "title": "Blanqueamiento en Clínica",
-                    "description": "Tratamiento realizado en nuestra clínica con productos de alta concentración y luz especializada para resultados inmediatos."
+                    "title": "Blanqueamiento en Clínica con Polus de Beyond",
+                    "description": "Tratamiento en consultorio con el robot Polus de Beyond: luz LED y halógena filtrada, sin calor ni UV, y ultrasonido. Son 2 sesiones de 10 minutos en la misma cita, con mínima sensibilidad y resultados visibles desde la primera sesión."
                 },
                 {
                     "title": "Blanqueamiento Domiciliario",
@@ -663,18 +663,22 @@
             ],
             "benefitsTitle": "Beneficios del Blanqueamiento",
             "benefits": [
-                "En clínica y/o domiciliario supervisado",
-                "Resultados visibles en poco tiempo",
+                "Blanqueamiento en clínica con Polus de Beyond",
+                "Mínima sensibilidad gracias a la luz fría filtrada",
+                "Solo 2 sesiones de 10 minutos en una cita",
+                "Resultados visibles desde la primera sesión",
                 "Tratamiento seguro y efectivo",
                 "Mejora significativa de la estética",
                 "Aumenta la confianza y autoestima",
                 "Mantenimiento con retoques periódicos"
             ],
             "timeLines": [
-                "45–60 min por sesión."
+                "Polus de Beyond: 2 sesiones de 10 min en la misma cita.",
+                "La consulta incluye valoración, preparación y protección de encías."
             ],
             "priceLines": [
-                "$3900 MXN (completo) / $1,500 MXN (retoque)."
+                "$4,900 MXN blanqueamiento con Polus de Beyond.",
+                "$1,500 MXN retoque."
             ]
         },
         "carillas": {
