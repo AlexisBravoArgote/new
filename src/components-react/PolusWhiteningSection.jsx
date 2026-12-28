@@ -147,18 +147,17 @@ export default function PolusWhiteningSection({ className = "" }) {
                     >
                         <figure className="dc-treatment-video-card flex h-full flex-col items-center rounded-2xl p-4 md:p-5">
                             <h3 className="text-center text-base font-semibold text-[#e4b892] md:text-lg">{imageTitle}</h3>
-                            <img
-                                src={POLUS_IMAGE_SRC}
-                                alt={t("polus.imageAlt", { defaultValue: "Robot de blanqueamiento dental Polus de Beyond con luz azul" })}
-                                width={720}
-                                height={960}
-                                loading="lazy"
-                                decoding="async"
-                                className="mt-4 w-full flex-1 rounded-xl object-cover ring-1 ring-[#e4b892]/15"
-                            />
-                            <figcaption className="mt-3 text-center text-xs text-white/45">
-                                {t("polus.imageNote", { defaultValue: "Imagen ilustrativa" })}
-                            </figcaption>
+                            <div className="relative mt-4 flex w-full flex-1 items-center justify-center rounded-xl bg-[radial-gradient(ellipse_70%_60%_at_50%_45%,rgba(228,184,146,0.16),transparent_70%)] py-4">
+                                <img
+                                    src={POLUS_IMAGE_SRC}
+                                    alt={t("polus.imageAlt", { defaultValue: "Robot de blanqueamiento dental Polus de Beyond" })}
+                                    width={443}
+                                    height={1024}
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="h-auto max-h-[420px] w-auto object-contain drop-shadow-[0_18px_30px_rgba(0,0,0,0.45)]"
+                                />
+                            </div>
                         </figure>
                     </motion.aside>
                 </div>
