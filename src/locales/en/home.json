@@ -586,6 +586,10 @@
                 {
                     "q": "Do you use digital dental technology?",
                     "a": "Yes. We use 3D intraoral scanning, dental CBCT tomography, digital X-rays, and computer-assisted planning for more precise treatments."
+                },
+                {
+                    "q": "Do you have parking?",
+                    "a": "Yes. Every clinic has free, secure parking, so you can arrive comfortably for your appointment."
                 }
             ]
         },

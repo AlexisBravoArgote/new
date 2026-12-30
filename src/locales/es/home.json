@@ -590,6 +590,10 @@
                 {
                     "q": "¿Usan tecnología dental digital?",
                     "a": "Sí. Contamos con escáner intraoral 3D, tomografía dental CBCT, radiografía digital y planificación asistida por computadora para tratamientos más precisos."
+                },
+                {
+                    "q": "¿Cuentan con estacionamiento?",
+                    "a": "Sí. En todas nuestras clínicas hay estacionamiento gratuito y seguro, para que llegues con tranquilidad a tu cita."
                 }
             ]
         },

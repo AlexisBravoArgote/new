@@ -559,6 +559,10 @@
             {
                 "q": "Was beinhaltet der erste Termin?",
                 "a": "Klinische Untersuchung, notwendige Studien und ein individueller Behandlungsplan."
+            },
+            {
+                "q": "Gibt es Parkplätze?",
+                "a": "Ja. In allen unseren Kliniken gibt es kostenlose und sichere Parkplätze, damit Sie entspannt zu Ihrem Termin kommen."
             }
         ]
     },

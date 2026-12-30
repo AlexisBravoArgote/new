@@ -559,6 +559,10 @@
             {
                 "q": "Que comprend la première consultation ?",
                 "a": "Évaluation clinique, examens nécessaires et plan personnalisé."
+            },
+            {
+                "q": "Y a-t-il un parking ?",
+                "a": "Oui. Toutes nos cliniques disposent d'un parking gratuit et sécurisé, pour arriver sereinement à votre rendez-vous."
             }
         ]
     },

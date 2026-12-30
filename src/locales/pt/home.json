@@ -559,6 +559,10 @@
             {
                 "q": "O que inclui a primeira consulta?",
                 "a": "Avaliação clínica, exames necessários e plano personalizado."
+            },
+            {
+                "q": "Vocês têm estacionamento?",
+                "a": "Sim. Em todas as nossas clínicas há estacionamento gratuito e seguro, para você chegar com tranquilidade à consulta."
             }
         ]
     },

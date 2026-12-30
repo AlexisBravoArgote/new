@@ -559,6 +559,10 @@
             {
                 "q": "Cosa include la prima visita?",
                 "a": "Valutazione clinica, esami necessari e piano personalizzato."
+            },
+            {
+                "q": "C'è un parcheggio?",
+                "a": "Sì. In tutte le nostre cliniche c'è un parcheggio gratuito e sicuro, così puoi arrivare con tranquillità al tuo appuntamento."
             }
         ]
     },
